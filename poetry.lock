@@ -1372,20 +1372,20 @@ files = [
 
 [[package]]
 name = "pygithub"
-version = "2.8.1"
+version = "2.11.0"
 description = "Use the full Github API v3"
 optional = false
-python-versions = ">=3.8"
+python-versions = ">=3.10"
 files = [
-    {file = "pygithub-2.8.1-py3-none-any.whl", hash = "sha256:23a0a5bca93baef082e03411bf0ce27204c32be8bfa7abc92fe4a3e132936df0"},
-    {file = "pygithub-2.8.1.tar.gz", hash = "sha256:341b7c78521cb07324ff670afd1baa2bf5c286f8d9fd302c1798ba594a5400c9"},
+    {file = "pygithub-2.11.0-py3-none-any.whl", hash = "sha256:0e6889aacd0eafc1dae4bf704bd6fa00710ff3070bf554ba69b6c4ff2c964a89"},
+    {file = "pygithub-2.11.0.tar.gz", hash = "sha256:84b8c0d7adcf3097d314f6bd1859621c24f1950199574840705fdb957ad9ca10"},
 ]
 
 [package.dependencies]
 pyjwt = {version = ">=2.4.0", extras = ["crypto"]}
 pynacl = ">=1.4.0"
 requests = ">=2.14.0"
-typing-extensions = ">=4.5.0"
+typing-extensions = {version = ">=4.5.0", markers = "python_version < \"3.13\""}
 urllib3 = ">=1.26.0"
 
 [[package]]
@@ -1965,4 +1965,4 @@ zstd = ["backports-zstd (>=1.0.0)"]
 [metadata]
 lock-version = "2.0"
 python-versions = ">=3.11, <3.14"
-content-hash = "0c7033354019070540a7357436c97ffcee29cc67bd66be0752f7992f4e0f5e45"
+content-hash = "1d604d1d78869406a93995219b83ac3dc93a66660f1df8eafd6187b9f98d971f"
