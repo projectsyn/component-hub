@@ -11,7 +11,7 @@ content:
       start_path: docs
 ui:
   bundle:
-    url: https://github.com/vshn/antora-ui/releases/download/v3.2.0/ui-bundle-syn.zip
+    url: https://github.com/vshn/antora-ui/releases/download/v3.4.0/ui-bundle-syn.zip
     snapshot: false
   supplemental_files:
     - path: ui.yml
